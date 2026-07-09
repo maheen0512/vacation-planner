@@ -1,5 +1,6 @@
 # vacation-planner
 A group vacation planner that resolves the "too many cooks" problem — instead of averaging votes, it finds the destination with the least overall dissatisfaction using fairness-weighted scoring, hard deal-breaker filtering, and tie-breaking logic. Built with React.
+
 Here's what you can find in the website:
 Create trips and add multiple travelers with full profiles (budget in DHS, dates, climate, travel style, flight limits, activity rankings, and deal breakers)
 Anonymous rating system — each traveler rates 10 real destinations across 9 dimensions (interest, affordability, food, activities, shopping, beaches, nightlife, family-friendly, scenic value)
